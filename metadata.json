@@ -1,0 +1,6 @@
+{
+  "name": "Merry Christmas 粒子圣诞树",
+  "description": "基于 Three.js 与 MediaPipe 手势识别的实时 3D 粒子圣诞树交互网页，支持张开、握拳、捏合换色与手势旋转。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
